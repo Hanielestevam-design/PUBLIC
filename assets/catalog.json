@@ -1,0 +1,689 @@
+{
+ "tile_px": [
+  64,
+  32
+ ],
+ "avatares": {
+  "size": [
+   64,
+   64
+  ],
+  "dirs": [
+   "south-east",
+   "south-west",
+   "north-east",
+   "north-west"
+  ],
+  "funcoes": {
+   "camaras": {
+    "south-east": "avatares/camaras/south-east.png",
+    "south-west": "avatares/camaras/south-west.png",
+    "north-east": "avatares/camaras/north-east.png",
+    "north-west": "avatares/camaras/north-west.png"
+   },
+   "compras": {
+    "south-east": "avatares/compras/south-east.png",
+    "south-west": "avatares/compras/south-west.png",
+    "north-east": "avatares/compras/north-east.png",
+    "north-west": "avatares/compras/north-west.png"
+   },
+   "estoque": {
+    "south-east": "avatares/estoque/south-east.png",
+    "south-west": "avatares/estoque/south-west.png",
+    "north-east": "avatares/estoque/north-east.png",
+    "north-west": "avatares/estoque/north-west.png"
+   },
+   "expedicao": {
+    "south-east": "avatares/expedicao/south-east.png",
+    "south-west": "avatares/expedicao/south-west.png",
+    "north-east": "avatares/expedicao/north-east.png",
+    "north-west": "avatares/expedicao/north-west.png"
+   },
+   "pcp": {
+    "south-east": "avatares/pcp/south-east.png",
+    "south-west": "avatares/pcp/south-west.png",
+    "north-east": "avatares/pcp/north-east.png",
+    "north-west": "avatares/pcp/north-west.png"
+   },
+   "producao": {
+    "south-east": "avatares/producao/south-east.png",
+    "south-west": "avatares/producao/south-west.png",
+    "north-east": "avatares/producao/north-east.png",
+    "north-west": "avatares/producao/north-west.png"
+   },
+   "recepcao": {
+    "south-east": "avatares/recepcao/south-east.png",
+    "south-west": "avatares/recepcao/south-west.png",
+    "north-east": "avatares/recepcao/north-east.png",
+    "north-west": "avatares/recepcao/north-west.png"
+   }
+  }
+ },
+ "moveis": [
+  {
+   "id": "mesa_reuniao",
+   "dirs": {
+    "south-east": {
+     "file": "moveis/mesa_reuniao/south-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 45
+     }
+    },
+    "north-east": {
+     "file": "moveis/mesa_reuniao/north-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 44
+     }
+    },
+    "north-west": {
+     "file": "moveis/mesa_reuniao/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 44
+     }
+    },
+    "south-west": {
+     "file": "moveis/mesa_reuniao/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 45
+     }
+    }
+   },
+   "usar_apenas_diagonais": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "tipo": "isometrico_real"
+  },
+  {
+   "id": "computador",
+   "dirs": {
+    "south-east": {
+     "file": "moveis/computador/south-east.png",
+     "anchor": {
+      "x": 26,
+      "y": 41
+     }
+    },
+    "north-east": {
+     "file": "moveis/computador/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 39
+     }
+    },
+    "north-west": {
+     "file": "moveis/computador/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 39
+     }
+    },
+    "south-west": {
+     "file": "moveis/computador/south-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 43
+     }
+    }
+   },
+   "usar_apenas_diagonais": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "tipo": "isometrico_real"
+  },
+  {
+   "id": "armario",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/armario/south-east.png",
+     "anchor": {
+      "x": 21,
+      "y": 64
+     }
+    },
+    "south-west": {
+     "file": "moveis/armario/south-west.png",
+     "anchor": {
+      "x": 21,
+      "y": 65
+     }
+    },
+    "north-west": {
+     "file": "moveis/armario/north-west.png",
+     "anchor": {
+      "x": 21,
+      "y": 64
+     }
+    },
+    "north-east": {
+     "file": "moveis/armario/north-east.png",
+     "anchor": {
+      "x": 21,
+      "y": 65
+     }
+    }
+   }
+  },
+  {
+   "id": "arquivo",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/arquivo/south-east.png",
+     "anchor": {
+      "x": 13,
+      "y": 55
+     }
+    },
+    "south-west": {
+     "file": "moveis/arquivo/south-west.png",
+     "anchor": {
+      "x": 13,
+      "y": 55
+     }
+    },
+    "north-west": {
+     "file": "moveis/arquivo/north-west.png",
+     "anchor": {
+      "x": 13,
+      "y": 55
+     }
+    },
+    "north-east": {
+     "file": "moveis/arquivo/north-east.png",
+     "anchor": {
+      "x": 13,
+      "y": 55
+     }
+    }
+   }
+  },
+  {
+   "id": "balcao",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/balcao/south-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 53
+     }
+    },
+    "south-west": {
+     "file": "moveis/balcao/south-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 60
+     }
+    },
+    "north-west": {
+     "file": "moveis/balcao/north-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 53
+     }
+    },
+    "north-east": {
+     "file": "moveis/balcao/north-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 60
+     }
+    }
+   }
+  },
+  {
+   "id": "estante",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/estante/south-east.png",
+     "anchor": {
+      "x": 22,
+      "y": 66
+     }
+    },
+    "south-west": {
+     "file": "moveis/estante/south-west.png",
+     "anchor": {
+      "x": 22,
+      "y": 66
+     }
+    },
+    "north-west": {
+     "file": "moveis/estante/north-west.png",
+     "anchor": {
+      "x": 22,
+      "y": 66
+     }
+    },
+    "north-east": {
+     "file": "moveis/estante/north-east.png",
+     "anchor": {
+      "x": 22,
+      "y": 66
+     }
+    }
+   }
+  },
+  {
+   "id": "impressora",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/impressora/south-east.png",
+     "anchor": {
+      "x": 19,
+      "y": 54
+     }
+    },
+    "south-west": {
+     "file": "moveis/impressora/south-west.png",
+     "anchor": {
+      "x": 19,
+      "y": 54
+     }
+    },
+    "north-west": {
+     "file": "moveis/impressora/north-west.png",
+     "anchor": {
+      "x": 19,
+      "y": 54
+     }
+    },
+    "north-east": {
+     "file": "moveis/impressora/north-east.png",
+     "anchor": {
+      "x": 19,
+      "y": 54
+     }
+    }
+   }
+  },
+  {
+   "id": "sofa",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/sofa/south-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 50
+     }
+    },
+    "south-west": {
+     "file": "moveis/sofa/south-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 50
+     }
+    },
+    "north-west": {
+     "file": "moveis/sofa/north-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 50
+     }
+    },
+    "north-east": {
+     "file": "moveis/sofa/north-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 50
+     }
+    }
+   }
+  },
+  {
+   "id": "mesa",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/mesa/south-east.png",
+     "anchor": {
+      "x": 27,
+      "y": 58
+     }
+    },
+    "south-west": {
+     "file": "moveis/mesa/south-west.png",
+     "anchor": {
+      "x": 27,
+      "y": 59
+     }
+    },
+    "north-west": {
+     "file": "moveis/mesa/north-west.png",
+     "anchor": {
+      "x": 27,
+      "y": 58
+     }
+    },
+    "north-east": {
+     "file": "moveis/mesa/north-east.png",
+     "anchor": {
+      "x": 27,
+      "y": 59
+     }
+    }
+   }
+  },
+  {
+   "id": "quadro_branco",
+   "tipo": "provisorio_deformado",
+   "usar_apenas": [
+    "south-east",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/quadro_branco/south-east.png",
+     "anchor": {
+      "x": 22,
+      "y": 62
+     }
+    },
+    "south-west": {
+     "file": "moveis/quadro_branco/south-west.png",
+     "anchor": {
+      "x": 22,
+      "y": 62
+     }
+    },
+    "north-west": {
+     "file": "moveis/quadro_branco/north-west.png",
+     "anchor": {
+      "x": 22,
+      "y": 62
+     }
+    },
+    "north-east": {
+     "file": "moveis/quadro_branco/north-east.png",
+     "anchor": {
+      "x": 22,
+      "y": 62
+     }
+    }
+   }
+  },
+  {
+   "id": "planta",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/planta/south-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 46
+     }
+    },
+    "north-east": {
+     "file": "moveis/planta/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 46
+     }
+    },
+    "north-west": {
+     "file": "moveis/planta/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 46
+     }
+    },
+    "south-west": {
+     "file": "moveis/planta/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 46
+     }
+    }
+   }
+  },
+  {
+   "id": "luminaria",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/luminaria/south-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-east": {
+     "file": "moveis/luminaria/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-west": {
+     "file": "moveis/luminaria/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "south-west": {
+     "file": "moveis/luminaria/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    }
+   }
+  },
+  {
+   "id": "lixeira",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/lixeira/south-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 42
+     }
+    },
+    "north-east": {
+     "file": "moveis/lixeira/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 42
+     }
+    },
+    "north-west": {
+     "file": "moveis/lixeira/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 42
+     }
+    },
+    "south-west": {
+     "file": "moveis/lixeira/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 42
+     }
+    }
+   }
+  },
+  {
+   "id": "caixas",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/caixas/south-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 45
+     }
+    },
+    "north-east": {
+     "file": "moveis/caixas/north-east.png",
+     "anchor": {
+      "x": 25,
+      "y": 45
+     }
+    },
+    "north-west": {
+     "file": "moveis/caixas/north-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 45
+     }
+    },
+    "south-west": {
+     "file": "moveis/caixas/south-west.png",
+     "anchor": {
+      "x": 25,
+      "y": 45
+     }
+    }
+   }
+  },
+  {
+   "id": "cadeira",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/cadeira/south-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-east": {
+     "file": "moveis/cadeira/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-west": {
+     "file": "moveis/cadeira/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "south-west": {
+     "file": "moveis/cadeira/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    }
+   }
+  },
+  {
+   "id": "bebedouro",
+   "tipo": "provisorio_frontal_simetrico",
+   "usar_apenas": [
+    "south-east",
+    "north-east",
+    "north-west",
+    "south-west"
+   ],
+   "dirs": {
+    "south-east": {
+     "file": "moveis/bebedouro/south-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-east": {
+     "file": "moveis/bebedouro/north-east.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "north-west": {
+     "file": "moveis/bebedouro/north-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    },
+    "south-west": {
+     "file": "moveis/bebedouro/south-west.png",
+     "anchor": {
+      "x": 24,
+      "y": 47
+     }
+    }
+   }
+  }
+ ],
+ "nota": "Itens provisorio_* serao substituidos por versoes isometricas reais em janeiro; manter ids e pastas. Deformados: colocar encostados na parede de fundo (south-east na parede esquerda, south-west na direita)."
+}
