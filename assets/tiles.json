@@ -1,0 +1,71 @@
+{
+ "piso": {
+  "tamanho": [
+   64,
+   32
+  ],
+  "ancora_vertice_topo": [
+   32,
+   0
+  ],
+  "variantes": [
+   "a",
+   "b"
+  ],
+  "salas": [
+   "recepcao",
+   "compras",
+   "estoque",
+   "pcp",
+   "producao",
+   "camaras",
+   "expedicao",
+   "gerencia",
+   "corredor"
+  ],
+  "uso": "alternar a/b em xadrez ((i+j)%2). Posição na tela: x=(i-j)*32, y=(i+j)*16; imagem desenhada em (x-32, y) com o vértice de topo do losango em (x,y)."
+ },
+ "parede": {
+  "altura_px": 64,
+  "tamanho": [
+   32,
+   80
+  ],
+  "esquerda": {
+   "arquivos": [
+    "esquerda.png",
+    "esquerda_janela.png",
+    "esquerda_quadro.png"
+   ],
+   "ancora_na_imagem": [
+    0,
+    80
+   ],
+   "coincide_com": "vértice ESQUERDO do tile; usar nos tiles da borda de trás-esquerda (vizinho i-1)"
+  },
+  "direita": {
+   "arquivos": [
+    "direita.png",
+    "direita_janela.png",
+    "direita_quadro.png"
+   ],
+   "ancora_na_imagem": [
+    0,
+    64
+   ],
+   "coincide_com": "vértice de TOPO do tile; usar nos tiles da borda de trás-direita (vizinho j-1)"
+  },
+  "quina": {
+   "arquivo": "quina.png",
+   "tamanho": [
+    6,
+    68
+   ],
+   "ancora_base_centro": [
+    3,
+    68
+   ],
+   "coincide_com": "vértice de topo do tile de canto"
+  }
+ }
+}
